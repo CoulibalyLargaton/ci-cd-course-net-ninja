@@ -1,3 +1,6 @@
+# First main branch
+I created this one to keep a history of the first main branch
+
 # Quotes API
 
 A small Express and TypeScript API for the beginner CI/CD course on netninja.dev. 
